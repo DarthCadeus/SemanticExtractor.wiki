@@ -1,3 +1,17 @@
+# Table of Contents
+=================
+
+   * [Summary](#summary)
+   * [Description of Each Tier](#description-of-each-tier)
+      * [Tier 1](#tier-1)
+         * [Tier 1.1](#tier-11)
+            * [Subject forms](#subject-forms)
+            * [Predicate forms](#predicate-forms)
+            * [Object forms](#object-forms)
+         * [Tier 1.2](#tier-12)
+            * [Subject forms](#subject-forms-1)
+            * [Phrase structure](#phrase-structure)
+
 # Summary
 Sentence Tiering is a way to classify sentences based on their complexity.
 
