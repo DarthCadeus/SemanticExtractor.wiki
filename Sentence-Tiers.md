@@ -21,8 +21,7 @@ Expanded based on Tier 1.1 sentences. It introduces some very basic phrase struc
 * A gerund (phrase)
 
 ***
-The phrase here is comprised of,
+The phrase here is comprised of, (all of which has to go before the noun)
 #### Phrase structure
 * determiner <optional>
 * attribute adjectives
-All of which has to go before the noun
