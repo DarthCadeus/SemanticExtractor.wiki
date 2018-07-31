@@ -1,5 +1,5 @@
 # Summary
-Sentence Tiering is a way to classify sentences based on their complexity. 
+Sentence Tiering is a way to classify sentences based on their complexity.
 
 # Description of Each Tier
 ## Tier 1
@@ -19,3 +19,10 @@ Expanded based on Tier 1.1 sentences. It introduces some very basic phrase struc
 #### Subject forms
 * Noun or pronoun (phrase)
 * A gerund (phrase)
+
+***
+The phrase here is comprised of,
+#### Phrase structure
+* determiner <optional>
+* attribute adjectives
+All of which has to go before the noun
