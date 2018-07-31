@@ -6,6 +6,16 @@ Sentence Tiering is a way to classify sentences based on their complexity.
 ### Tier 1.1
 The most basic sentence, following a strict subject+predicate+object or subject+predicate structure. In this case, the subject, predicate, and object have to be individual words, instead of phrases. The possible form for each are listed below (from wikipedia):
 #### Subject forms
-* Noun (phrase) or pronoun
-* A gerund (phrase)
+* Noun or pronoun
+* A gerund
 * An expletive
+#### Predicate forms
+* verb
+#### Object forms
+_same as Subject forms_
+
+### Tier 1.2
+Expanded based on Tier 1.1 sentences. It introduces some very basic phrase structure. The expansions are listed below. Those that remain the same are not listed.
+#### Subject forms
+* Noun or pronoun (phrase)
+* A gerund (phrase)
