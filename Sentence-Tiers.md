@@ -1,5 +1,4 @@
 # Table of Contents
-=================
 
    * [Summary](#summary)
    * [Description of Each Tier](#description-of-each-tier)
